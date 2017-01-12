@@ -1,0 +1,3 @@
+Today, I was supposed to create a wiki page for the lecture of Thursday, January 5, 2017... However, I was not aware of what the actual term "wiki" meant and I knew it, in no way, meant that I needed to go onto wikileaks or wikipedia.com
+Therefore, I am unable to accurately depict what was actually covered in THAT lecture alone.  
+I do believe it was solely github account creation and learning about pulls and branches, master and sub-branches, and how to edit someones code, publish it for their review, and then they can then decide if they want to merge it to their primary file or not.
